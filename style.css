@@ -1,0 +1,213 @@
+ body {
+        font-family: Arial, sans-serif;
+}
+.navbar-custom {
+    background-color: #fff;
+}
+.hero {
+    background-color: #f9fafb;
+    min-height: 90vh;
+    display: flex;
+    align-items: center;
+}
+.hero h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+}
+.hero h1 span {
+    color: #22c55e; 
+}
+.hero p {
+    color: #6b7280; 
+    margin-bottom: 20px;
+}
+.hero img {
+    max-width: 80%;
+    height: auto;
+}
+.btn-register {
+    background-color: #22c55e;
+    color: white;
+    border-radius: 5px;
+}
+.btn-register:hover {
+    background-color: #1da94e;
+}
+
+/* section2 */
+
+
+.section-title {
+    font-size: 2.2rem;
+    font-weight: 600;
+}
+.text-muted-small {
+    color: #6b7280;
+    font-size: 0.95rem;
+}
+.client-logos img {
+    max-height: 40px;
+    margin: 15px;
+    filter: grayscale(100%);
+    transition: 0.3s;
+}
+.client-logos img:hover {
+    filter: grayscale(0%);
+    transform: scale(1.05);
+}
+.feature-card {
+    border: none;
+    background: #fff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+    border-radius: 12px;
+    transition: 0.3s;
+}
+.feature-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.08);
+}
+.feature-icon {
+    font-size: 2rem;
+    color: #22c55e;
+    margin-bottom: 10px;
+}
+
+
+/* section3 */
+
+.btn-learn {
+    background-color: #22c55e;
+    color: #fff;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+.btn-learn:hover {
+    background-color: #1da94e;
+    color: #fff;
+}
+.stats-section {
+    background-color: #f9fafb;
+    padding: 50px 0;
+}
+.stats-section h2 {
+    font-size: 1.6rem;
+    font-weight: 600;
+}
+.stats-section h2 span {
+    color: #22c55e;
+}
+.stat-box {
+    text-align: center;
+    padding: 15px;
+}
+.stat-icon {
+    font-size: 1.8rem;
+    color: #22c55e;
+    margin-bottom: 5px;
+}
+.stat-number {
+    font-size: 1.4rem;
+    font-weight: 700;
+}
+
+
+/* section4 */
+
+
+section.bg-white h2 {
+    font-size: 2rem;
+    color: #222;
+}
+section.bg-white p {
+    color: #6b7280;
+    font-size: 1rem;
+}
+section.bg-white .btn-success {
+    background-color: #22c55e;
+    border-radius: 6px;
+    font-weight: 500;
+}
+section.bg-white .btn-success:hover {
+    background-color: #1da94e;
+}
+section[style*="background-color: #f9fafb;"] {
+    font-size: 1rem;
+}
+.text-success {
+    color: #22c55e !important;
+}
+
+/* section 5 */
+
+/* Blog card custom styles */
+.card {
+    border-radius: 16px;
+}
+.card-img-top {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    height: 200px;
+    object-fit: cover;
+}
+.card-body p {
+    font-size: 1.05rem;
+    color: #222;
+}
+.text-success {
+    color: #22c55e !important;
+}
+.btn-success {
+    background-color: #22c55e;
+    border-radius: 6px;
+    font-weight: 500;
+}
+.btn-success:hover {
+    background-color: #1da94e;
+}
+
+
+
+
+
+
+
+
+/* footer */
+
+/* Footer styles */
+.footer-section {
+    background-color: #29313a;
+    color: #fff;
+    font-size: 1rem;
+}
+.footer-section h6 {
+    color: #fff;
+    font-size: 1.1rem;
+}
+.footer-link {
+    color: #bfc8d0;
+    text-decoration: none;
+    display: block;
+    margin-bottom: 8px;
+    transition: color 0.2s;
+}
+.footer-link:hover {
+    color: #22c55e;
+}
+.footer-section input.form-control::placeholder {
+    color: #bfc8d0;
+    opacity: 1;
+}
+.footer-section .btn-success {
+    background-color: #22c55e;
+    border-radius: 6px;
+    border: none;
+}
+.footer-section .btn-success:hover {
+    background-color: #1da94e;
+}
+.footer-section svg {
+    vertical-align: middle;
+}
+
+
